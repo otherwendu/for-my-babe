@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru" data-look="cherry">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For My Babe</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0c10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="My Babe">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-glow"></div>
+  <nav class="topbar">
+    <div class="brand"><span class="logo"></span>FOR MY<b>BABE</b></div>
+    <button class="chip-btn" data-a="settings">Настройки</button>
+  </nav>
+  <div class="hero-inner">
+    <div class="eyebrow" id="heroEyebrow"></div>
+    <h1>For My<br><span class="grad">Babe</span></h1>
+    <div class="rings" id="heroRings"></div>
+    <div class="hero-chips" id="heroChips"></div>
+  </div>
+</header>
+<main>
+  <section class="tab on" id="t-today"><div id="today"></div></section>
+  <section class="tab" id="t-plan"></section>
+  <section class="tab" id="t-prog"></section>
+  <section class="tab" id="t-cat"></section>
+</main>
+<div id="rest" class="timer" role="timer"></div>
+<nav class="dock" id="nav">
+  <button class="on" data-a="tab" data-t="today"><svg viewBox="0 0 24 24"><path d="M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12"/></svg><span>Сегодня</span></button>
+  <button data-a="tab" data-t="plan"><svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg><span>План</span></button>
+  <button data-a="tab" data-t="prog"><svg viewBox="0 0 24 24"><path d="M4 19V11M10 19V5M16 19v-6M22 19H2"/></svg><span>Прогресс</span></button>
+  <button data-a="tab" data-t="cat"><svg viewBox="0 0 24 24"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg><span>Упражнения</span></button>
+</nav>
+<div id="veil" class="veil" data-a="close"></div>
+<div id="sheet" class="sheet" role="dialog" aria-modal="true"></div>
+<div id="fin"></div>
+<div id="veil2" class="veil" data-a="how-x"></div>
+<div id="how" class="sheet" role="dialog" aria-modal="true" aria-label="Как делать упражнение"></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="exlib.js"></script>
+<script src="how.js"></script>
+<script src="program.js"></script>
+<script src="fig.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
