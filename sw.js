@@ -1,4 +1,4 @@
-const C = "fmb-9", F = ["./", "index.html", "styles.css", "exlib.js", "program.js", "fig.js", "how.js", "label.js", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "img/rack.jpg", "img/plates.jpg", "img/dark.jpg", "img/hall.jpg", "img/lines.jpg", "img/kettle.jpg", "img/bar.jpg"];
+const C = "fmb-10", F = ["./", "index.html", "styles.css", "exlib.js", "program.js", "fig.js", "how.js", "label.js", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "img/rack.jpg", "img/plates.jpg", "img/dark.jpg", "img/hall.jpg", "img/lines.jpg", "img/kettle.jpg", "img/bar.jpg"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(F))); self.skipWaiting(); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith("fmb-") && x !== C && x !== "fmb-fonts").map(x => caches.delete(x)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {

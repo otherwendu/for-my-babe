@@ -446,7 +446,7 @@ select{background:var(--card2);border:1px solid var(--line2);border-radius:12px;
 
 /* --- еда: дневник съеденного и чтение этикеток --- */
 .eat .bh{margin-bottom:10px}
-.eat3{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:8px;margin-bottom:10px}
+.eat3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:10px}
 .eat3>div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
 .eat3 b{display:block;font:800 20px var(--disp);letter-spacing:-.02em;white-space:nowrap}
 .eat3 b small{font:600 12px var(--font);color:var(--mut);letter-spacing:0}
@@ -478,3 +478,16 @@ select{background:var(--card2);border:1px solid var(--line2);border-radius:12px;
 .wbig b{font:800 36px/1.1 var(--disp);letter-spacing:-.03em}
 .wbig span{flex:1;color:var(--mut);font-weight:600}
 .wbig .lnk{align-self:center}
+
+/* --- белок сегодня: кольцо --- */
+.pv{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.rp .rfg{stroke:var(--or)}.rp .rbg{stroke:var(--line2)}
+.rp svg{filter:drop-shadow(0 0 7px rgba(var(--rgb),.45))}
+.rp .rin b{font-size:26px}.rp .rin span{font-size:11px}
+.rp.full .rfg{stroke:var(--lime)}.rp.full svg{filter:drop-shadow(0 0 7px rgba(var(--lrgb),.45))}
+.pn{min-width:0}
+.pn>b{display:block;font:800 38px/1 var(--disp);letter-spacing:-.03em;white-space:nowrap}
+.pn>b small{font:700 15px var(--disp);color:var(--mut);letter-spacing:0}
+.pn i{display:inline-block;font-style:normal;margin-top:9px;font:700 13px var(--disp);color:var(--or);background:rgba(var(--rgb),.12);border:1px solid rgba(var(--rgb),.3);padding:4px 10px;border-radius:99px}
+.rp.full+.pn i{color:var(--lime);background:rgba(var(--lrgb),.1);border-color:rgba(var(--lrgb),.3)}
+.pn em{display:block;font-style:normal;color:var(--mut);font-size:12.5px;margin-top:8px}
