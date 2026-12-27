@@ -443,3 +443,30 @@ select{background:var(--card2);border:1px solid var(--line2);border-radius:12px;
 .cmp .r{right:8px}
 .cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
 .wkimg{display:block;width:100%;border-radius:16px;border:1px solid var(--line)}
+
+/* --- еда: дневник съеденного и чтение этикеток --- */
+.eat .bh{margin-bottom:10px}
+.eat3{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:8px;margin-bottom:10px}
+.eat3>div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
+.eat3 b{display:block;font:800 20px var(--disp);letter-spacing:-.02em;white-space:nowrap}
+.eat3 b small{font:600 12px var(--font);color:var(--mut);letter-spacing:0}
+.eat3 span{display:block;font-size:12px;color:var(--mut);font-weight:600}
+.eat3 .bar,.pbar{height:5px;border-radius:9px;background:var(--line);overflow:hidden}
+.eat3 .bar{margin-top:7px}.pbar{margin-top:14px}
+.eat3 .bar i,.pbar i{display:block;height:100%;background:var(--orG);border-radius:9px}
+.pbar i{width:3%;transition:width .35s}
+.eli{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:12px;background:var(--bg2);text-align:left;margin-top:6px;transition:transform .15s}
+.eli:active{transform:scale(.98)}
+.eli .t{flex:1;min-width:0}
+.eli strong{display:block;font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.eli small{display:block;font-size:12px;color:var(--mut)}
+.eli>b{font:700 14px var(--disp);color:var(--or);white-space:nowrap}
+.scan{display:flex;gap:12px;align-items:center;padding:10px;border-radius:14px;background:var(--bg2);border:1px solid var(--line2);margin-bottom:14px}
+.scan button{flex:none;line-height:0}
+.scan img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.scan p{font-size:13px;color:var(--mut)}.scan p b{color:var(--ink)}
+.scan.ok{border-color:rgba(var(--lrgb),.4)}.scan.ok p b{color:var(--lime)}
+.scan.chk{border-color:rgba(251,191,36,.45)}.scan.chk p b{color:var(--y)}
+.scan.big{display:block}.scan.big button{display:block;width:100%;margin-bottom:10px}
+.scan.big img{width:100%;height:auto;max-height:56vh;object-fit:contain}
+.scanimg{display:block;width:100%;max-height:42vh;object-fit:contain;border-radius:14px;background:var(--bg2)}
