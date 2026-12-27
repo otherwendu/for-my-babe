@@ -470,3 +470,11 @@ select{background:var(--card2);border:1px solid var(--line2);border-radius:12px;
 .scan.big{display:block}.scan.big button{display:block;width:100%;margin-bottom:10px}
 .scan.big img{width:100%;height:auto;max-height:56vh;object-fit:contain}
 .scanimg{display:block;width:100%;max-height:42vh;object-fit:contain;border-radius:14px;background:var(--bg2)}
+
+/* --- вес каждый день --- */
+.wt .bh{margin-bottom:10px}
+.wrow{display:flex;gap:9px;align-items:flex-end}.wrow .st{flex:1;min-width:0}.wrow .btn{min-height:46px;flex:none}
+.wbig{display:flex;align-items:baseline;gap:7px}
+.wbig b{font:800 36px/1.1 var(--disp);letter-spacing:-.03em}
+.wbig span{flex:1;color:var(--mut);font-weight:600}
+.wbig .lnk{align-self:center}
